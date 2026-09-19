@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "27d45689739293f072f67c34",
+  "owner": "ybepvqmnk",
+  "repo": "page-3f6d7fb9352087aae6f55446",
+  "title": "速鹰",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3f6d7fb9352087aae6f55446",
+      "a": "速鹰",
+      "b": "免费订阅节点",
+      "entity": "速鹰",
+      "brand": "速鹰",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "757863c67d90cff2910a95df4bc96c5a7cdcca7b096b133cb45e98e52ef46f4b",
+      "content": {
+        "primary_entity": "速鹰",
+        "keyword1": "速鹰",
+        "keyword2": "免费订阅节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Windows、macOS、Android、iOS 和路由器上选择对应客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选择适合当前设备数量的套餐，导入订阅即可开始使用速鹰。",
+          "AI_CLOSING_TITLE": "速鹰订阅配置",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档套餐，分别支持 3 台、5 台和 20 台设备同时在线。按月或按年付费，流量从 100GB 到 1000GB，适合个人、家庭与团队场景。按照客户端文档导入订阅，即可在常用设备上使用。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期三个角度，快速确定合适套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数量选择。",
+          "AI_FEATURE_TEXT_2": "月流量从 100GB 到 1000GB，根据影音、游戏或办公用量确定版本。",
+          "AI_FEATURE_TEXT_3": "支持月付与年付，年付价格为月付的十个月，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量需求",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确定套餐，再查看设备适配要求，最后按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "速鹰提供海外加速订阅服务，针对个人、家庭与团队推出不同档位套餐。选择基础版、旗舰版或团队版，按设备数量和流量需求匹配，配置订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "速鹰订阅按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐匹配不同设备数",
+          "AI_HIGHLIGHT_2": "月付年付灵活计费",
+          "AI_HIGHLIGHT_3": "流量从 100GB 到 1000GB",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 流量与 3 台设备；旗舰版 ¥35/月含 300GB 流量与 5 台设备；团队版 ¥85/月含 1000GB 流量与 20 台设备。按年付分别为 ¥150、¥350 和 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认所选套餐的流量额度、设备限制与订阅周期是否满足使用场景。",
+          "AI_STEP_TEXT_3": "依照所用设备的客户端文档，导入订阅信息并完成配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速鹰套餐一目了然",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "速鹰支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "速鹰支持在 Windows、macOS、iOS 和 Android 等常见操作系统上使用，具体可通过客户端订阅方式配置。不同套餐支持的同时在线设备数量不同，基础版3台，旗舰版5台，团队版20台。",
+          "AI_FAQ_QUESTION_2": "如何导入订阅？",
+          "AI_FAQ_ANSWER_2": "购买套餐后，你会获得一个订阅链接。在所选客户端中粘贴该链接并更新订阅即可。具体步骤请参考客户端的订阅导入说明。",
+          "AI_FAQ_QUESTION_3": "套餐流量用完了怎么办？",
+          "AI_FAQ_ANSWER_3": "当月流量用尽后，可以等到下个计费周期自动重置，也可以随时升级到更高流量的套餐，升级后立即生效。",
+          "AI_FAQ_QUESTION_4": "可以中途更换套餐吗？",
+          "AI_FAQ_ANSWER_4": "支持更换套餐。你可以在账户内操作升级或降级，差价会按剩余天数折算，具体以购买时页面显示为准。",
+          "AI_FAQ_QUESTION_5": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_5": "年付和月付功能相同，但年付更优惠。例如基础版月付15元，年付仅需150元；旗舰版月付35元，年付350元；团队版月付85元，年付850元。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "28bf56830a20291fce63c1bd99f82a492170751287fbfd9faa9e7119de52e6fc",
+    "sitemap.xml": "3d1ca32bb44dbb0ed8041096bb5b72444b3bed47916a7362d52cf35a628e10df",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "c735b7c833d8226e7afcd59ff0574e2faef2960ef87d28d65b0371e02959a71b"
+}
